@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-17T10:30:15 IST" name="HybridSuite" finished-at="2026-07-17T10:30:24 IST" duration-ms="8707">
+    <groups>
+      <group name="regression">
+        <method signature="ProductsTest.productsPage_shouldDisplaySixItems()[pri:0, instance:tests.ProductsTest@614df0a4]" name="productsPage_shouldDisplaySixItems" class="tests.ProductsTest"/>
+        <method signature="LoginTest.validLogin_shouldLandOnProductsPage()[pri:1, instance:tests.LoginTest@4758820d]" name="validLogin_shouldLandOnProductsPage" class="tests.LoginTest"/>
+        <method signature="LoginTest.addItemToCart_shouldShowCartBadge()[pri:2, instance:tests.LoginTest@4758820d]" name="addItemToCart_shouldShowCartBadge" class="tests.LoginTest"/>
+        <method signature="LoginTest.invalidLogin_shouldShowError()[pri:3, instance:tests.LoginTest@4758820d]" name="invalidLogin_shouldShowError" class="tests.LoginTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="LoginTest.validLogin_shouldLandOnProductsPage()[pri:1, instance:tests.LoginTest@4758820d]" name="validLogin_shouldLandOnProductsPage" class="tests.LoginTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-07-17T10:30:15 IST" name="HybridTests" finished-at="2026-07-17T10:30:24 IST" duration-ms="8707">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:15 IST" name="setup" finished-at="2026-07-17T10:30:19 IST" duration-ms="4340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLogin_shouldLandOnProductsPage()[pri:1, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:19 IST" name="validLogin_shouldLandOnProductsPage" finished-at="2026-07-17T10:30:20 IST" duration-ms="386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin_shouldLandOnProductsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:20 IST" name="tearDown" finished-at="2026-07-17T10:30:20 IST" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:20 IST" name="setup" finished-at="2026-07-17T10:30:21 IST" duration-ms="1426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidLogin_shouldShowError()[pri:3, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:21 IST" name="invalidLogin_shouldShowError" finished-at="2026-07-17T10:30:22 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin_shouldShowError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:22 IST" name="tearDown" finished-at="2026-07-17T10:30:22 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:22 IST" name="setup" finished-at="2026-07-17T10:30:23 IST" duration-ms="1195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addItemToCart_shouldShowCartBadge()[pri:2, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:23 IST" name="addItemToCart_shouldShowCartBadge" finished-at="2026-07-17T10:30:23 IST" depends-on-methods="tests.LoginTest.validLogin_shouldLandOnProductsPage" duration-ms="461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addItemToCart_shouldShowCartBadge -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4758820d]" started-at="2026-07-17T10:30:23 IST" name="tearDown" finished-at="2026-07-17T10:30:24 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.ProductsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductsTest@614df0a4]" started-at="2026-07-17T10:30:15 IST" name="setup" finished-at="2026-07-17T10:30:18 IST" duration-ms="3399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="productsPage_shouldDisplaySixItems()[pri:0, instance:tests.ProductsTest@614df0a4]" started-at="2026-07-17T10:30:18 IST" name="productsPage_shouldDisplaySixItems" finished-at="2026-07-17T10:30:19 IST" duration-ms="504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productsPage_shouldDisplaySixItems -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductsTest@614df0a4]" started-at="2026-07-17T10:30:19 IST" name="tearDown" finished-at="2026-07-17T10:30:19 IST" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ProductsTest -->
+    </test> <!-- HybridTests -->
+  </suite> <!-- HybridSuite -->
+</testng-results>
